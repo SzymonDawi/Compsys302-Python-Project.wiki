@@ -1,0 +1,5 @@
+Developing the protocol was quite a challenge as we had to think about what functionality we wanted to have and how it would be implemented. We settled on a login server and peer to peer posting, this is very suitable as it has a good middle ground between privacy and convenience.
+
+Python was suitable for the development as it is an easy language to uses and there is a lot of documentation for it. Cherrypy was also suitable as it is light weight and has all the functionality we need for this project.  
+
+For the future I would implement more security as my client wasn't extremely safe. Specifically I would authenticate the message with the signature, to make sure the it has not been tampered with. I would also implement background process for the cherrypy server to make the user experience better and smoother.  
