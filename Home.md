@@ -4,12 +4,12 @@ For this project I was tasked with creating a web app that uses a custom protoco
 ***
 Links:
 
-[System features](https://github.com/uoa-cs302/2019-Python-sbud159/wiki/System-features)
+[System features](https://github.com/SzymonDawi/Compsys302-Python-Project/wiki/System-features)
 
-[System implementation](https://github.com/uoa-cs302/2019-Python-sbud159/wiki/System-implementation-and-architecture)
+[System implementation](https://github.com/SzymonDawi/Compsys302-Python-Project/wiki/System-implementation-and-architecture)
 
-[Protocol](https://github.com/uoa-cs302/2019-Python-sbud159/wiki/Protocol-discussion)
+[Protocol](https://github.com/SzymonDawi/Compsys302-Python-Project/wiki/Protocol-discussion)
 
-[Security](https://github.com/uoa-cs302/2019-Python-sbud159/wiki/Security-of-the-network-discussion)
+[Security](https://github.com/SzymonDawi/Compsys302-Python-Project/wiki/Security-of-the-network-discussion)
 
-[General discussion](https://github.com/uoa-cs302/2019-Python-sbud159/wiki/General-discussion)
+[General discussion](https://github.com/SzymonDawi/Compsys302-Python-Project/wiki/General-discussion)
